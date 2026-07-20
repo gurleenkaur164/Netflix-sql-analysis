@@ -10,24 +10,7 @@ runtime, and the most prolific actors and directors on the platform.
 - `data/titles.csv` - 5,806 titles with genre, country, runtime, and IMDB/TMDB scores
 - `data/credits.csv` - 77,213 actor/director credits
 
-## Project structure
 
-```
-Netflix-SQL-Analysis/
-├── data/
-│   ├── titles.csv
-│   └── credits.csv
-├── results/                    # 24 CSVs - one per analysis question
-├── schema_postgres.sql         # PostgreSQL schema (titles, credits)
-├── migrate_to_postgres.py      # loads the CSVs into the netflix_analysis Postgres DB
-├── run_analysis.py             # runs every query against Postgres, exports results/*.csv
-├── Netflix_SQL_Analysis.sql    # the 23 queries, standalone reference
-├── build_db.py                 # (legacy) loads the CSVs into shows_movies.db (SQLite)
-├── shows_movies.db             # (legacy) SQLite database, kept for reference
-├── dashboard.html               # interactive HTML dashboard - open directly in a browser
-├── TABLEAU_GUIDE.md            # step-by-step guide to rebuild this in Tableau Public
-└── README.md
-```
 
 ## Database
 
